@@ -45,9 +45,3 @@ Use pandoc to convert a variety of formats to ConTeXt.
     or
       \processpandocfile[format=rst]{...}
 
-
-R
-=
-
-
-
