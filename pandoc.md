@@ -1,5 +1,4 @@
-Pandoc
-=====
+# Pandoc
 
 Use pandoc to convert a variety of formats to ConTeXt.
 
@@ -13,7 +12,7 @@ Use pandoc to convert a variety of formats to ConTeXt.
        format=markdown,
        directory=output]
 
-**Key features**:
+## Key features
 
 - The temporary files are stored in `output` directory. Hence, that directory
   must exist.
