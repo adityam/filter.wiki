@@ -20,28 +20,29 @@ Use pandoc to convert a variety of formats to ConTeXt.
 
 - The environment
 
-        \startpandoc
-        ...
-        \stoppandoc
+         \startpandoc
+          ...
+         \stoppandoc
 
     parses its content as markdown.
 
 - The command
 
-        \processpandocfile{...}
+         \processpandocfile{...}
 
     parses the file specified by its arguments as a markdown file.
 
 - To change the input format from markdown to, say rst, use
 
-      \setupexternalfilter[pandoc][format=rst]
+        \setupexternalfilter[pandoc][format=rst]
 
 - To change the input format locally, use:
 
-      \startpandoc[format=rst]
-      ....
-      \stoppandoc
+        \startpandoc[format=rst]
+        ....
+        \stoppandoc
 
     or
-      \processpandocfile[format=rst]{...}
+
+        \processpandocfile[format=rst]{...}
 
