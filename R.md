@@ -10,7 +10,7 @@ Execute R code from inside ConTeXt
          directory=output,
          readcommand=\typefile,
          read=no,
-         continue=yes,
+         cache=yes,
        ]
 
 ## Key features
