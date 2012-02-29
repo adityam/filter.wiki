@@ -6,11 +6,12 @@ Use pandoc to convert a variety of formats to ConTeXt.
 
     \defineexternalfilter
       [pandoc]
-      [filtercommand={pandoc -f \externalfilterparameter{format} -t context 
-                      -i \externalfilterinputfile\space
-                      -o \externalfilteroutputfile},
-       format=markdown,
-       directory=output]
+      [
+        filter={pandoc -f \externalfilterparameter{format} -t context 
+                       -o \externalfilteroutputfile},
+        format=markdown,
+        directory=output,
+      ]
 
 ## Key features
 
