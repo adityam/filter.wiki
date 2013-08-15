@@ -1,10 +1,10 @@
 [GNU LilyPond](http://lilypond.org) is the musical counterpart to TeX, a command-based note engraver.
 
-A setup can look like this:
+A setup as own module "t-lilyfilter" can look like this:
 
 	\startmodule[lilyfilter]
 
-	\def\LILYTEMP{lilytemp}
+	\def\LILYTEMP{lilytemp} % subdirectory for LilyPond files
 
 	\def\ParseLilypondFile#1% #1 is the name of the output file
 	  {\ctxlua{thirddata.parselilypondfile("#1")}}
@@ -42,9 +42,14 @@ A setup can look like this:
 		output={\externalfilterbasefile.pdf},
 		filtercommand={lilypond -dbackend=eps -dinclude-eps-fonts -dno-gs-load-fonts -o"\LILYTEMP/\externalfilterbasefile" "\externalfilterinputfile"}]
 
-	% More possible options of lilypond in lily.scm
+	% More possible options of LilyPond see lily.scm
 
 	\stopmodule
 
+Beware, this works only with ConTeXt MkIV, since it uses Lua.
+
+It includes single note lines (systems) to leave the page breaking to ConTeXt.
+
+Tested with LilyPond 2.16.2
 
 See also the [LilyPond page in ConTeXt wiki](http://wiki.contextgarden.net/LilyPond).
