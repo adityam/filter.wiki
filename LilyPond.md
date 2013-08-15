@@ -21,11 +21,9 @@ A setup as own module "t-lilyfilter" can look like this:
 	   -- include all systems (pages)
 	   -- name is like \LILYTEMP/mainfile-temp-lilypond-21.pdf
 	   logs.report("LILYPOND","name='" .. name .. "'")
-	   local syco = 0
 	   local scname = string.gsub(name, '%.pdf$', '-systems.count')
-	   for ts in io.lines(scname) do
-		 syco = ts*1
-	   end
+	   local syco = tonumber(io.loaddata(scname)) or 0
+
    
 	   for nr = 1, syco do
 		 logs.report("LILYPOND","including system no." .. nr)
