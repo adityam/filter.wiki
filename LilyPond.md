@@ -37,6 +37,7 @@ A setup as own module "t-lilyfilter" can look like this:
 	\usemodule[filter]
 	\defineexternalfilter[lilypond]
 		[continue=yes,
+                cache=yes,
 		readcommand=\ParseLilypondFile,
 		directory=\LILYTEMP/,
 		output={\externalfilterbasefile.pdf},
