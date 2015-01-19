@@ -7,7 +7,8 @@ Use pandoc to convert a variety of formats to ConTeXt.
     \defineexternalfilter
       [pandoc]
       [
-        filter={pandoc -f \externalfilterparameter{format} -t context 
+        filter={pandoc --no-wrap
+                       -f \externalfilterparameter{format} -t context 
                        -o \externalfilteroutputfile},
         format=markdown,
         directory=output,
