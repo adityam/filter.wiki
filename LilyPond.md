@@ -39,7 +39,7 @@ A setup as own module "t-lilyfilter" can look like this:
 		readcommand=\ParseLilypondFile,
 		directory=\LILYTEMP/,
 		output={\externalfilterbasefile.pdf},
-		filtercommand={lilypond -dbackend=eps -dinclude-eps-fonts -dno-gs-load-fonts -o"\LILYTEMP/\externalfilterbasefile" "\externalfilterinputfile"}]
+		filtercommand={lilypond -dbackend=eps -ddelete-intermediate-files -o"\LILYTEMP/\externalfilterbasefile/" "\externalfilterinputfile"},]
 
 	% More possible options of LilyPond see lily.scm
 
@@ -49,6 +49,6 @@ Beware, this works only with ConTeXt MkIV, since it uses Lua.
 
 It includes single note lines (systems) to leave the page breaking to ConTeXt.
 
-Tested with LilyPond 2.16.2
+Tested with LilyPond 2.16 to 2.20
 
 See also the [LilyPond page in ConTeXt wiki](http://wiki.contextgarden.net/LilyPond).
